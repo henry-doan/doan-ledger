@@ -1,8 +1,8 @@
 # Doan Ledger
 
-Create, send and track invoices in the browser. Part of the Doan suite, alongside Doan Excelsior (spreadsheets), Doan Docs (documents) and Doan Dome (presentations). Your data stays on your computer: there's no account, no server and no subscription.
+Create, send and track invoices in the browser. Your data stays on your computer: there's no account, no server and no subscription.
 
-It's the first of the Doan small-business tools (invoices, menu board, queue display, booking page) and sets up the shared business profile the others will use.
+It's the (invoices, menu board, queue display, booking page) and sets up the shared business profile the others will use.
 
 ## What it does
 
